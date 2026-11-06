@@ -117,7 +117,7 @@
 | `credit.title` | เครดิตและที่มา | Credits and source | ເຄຣດິດ ແລະ ແຫຼ່ງທີ່ມາ |
 | `credit.author` | ผู้แต่ง | Author | ຜູ້ແຕ່ງ |
 | `credit.source` | ต้นฉบับ | Original | ຕົ້ນສະບັບ |
-| `credit.license` | บันทึกสิทธิ์ | Rights note | ບັນທຶກສິດ |
+| `credit.license` | บันทึกสิทธิ์ | Rights note | ໝາຍເຫດລິຂະສິດ |
 | `credit.notSpecified` | ไม่ระบุ | Not specified | ບໍ່ລະບຸ |
 | `credit.newTab` | (เปิดในแท็บใหม่) | (opens in a new tab) | (ເປີດໃນແທັບໃໝ່) |
 | `credit.aiBadge` | แปลโดย AI (Claude) — อาจมีข้อผิดพลาด | Translated by AI (Claude) — may contain errors | ແປໂດຍ AI (Claude) — ອາດມີຂໍ້ຜິດພາດ |

@@ -120,7 +120,7 @@ export const lo: Messages = {
     title: "ເຄຣດິດ ແລະ ແຫຼ່ງທີ່ມາ",
     author: "ຜູ້ແຕ່ງ",
     source: "ຕົ້ນສະບັບ",
-    license: "ບັນທຶກສິດ",
+    license: "ໝາຍເຫດລິຂະສິດ",
     notSpecified: "ບໍ່ລະບຸ",
     newTab: "(ເປີດໃນແທັບໃໝ່)",
     aiBadge: "ແປໂດຍ AI (Claude) — ອາດມີຂໍ້ຜິດພາດ",
